@@ -32,13 +32,13 @@
 #define LUX_MAX       10000
 #define MIN_DUTY_CYCLE 10
 #define MAX_DUTY_CYCLE 70
-OPT3001_Result light;
+OPT3001_Result Light;
 static double lux = 0;
 static uint16_t Duty_Cycle_Left = 3750;
 
-void Sample_Light_sensor();
+void Sample_Light_Sensor();
 void Controller_1();
-void Timer_A1_Periodic_task(void);
+void Timer_A1_Periodic_Task(void);
 
 int main(void)
 {
