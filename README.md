@@ -78,3 +78,11 @@ The bus needs pull-up resistors, and its speed and reliable cable length are lim
 ## 4)Based on your results from the Procedure section, what was your measured SCL clock frequency? Is this value higher or lower than the expected SCL frequency? If there is a discrepancy between the measured and expected clock frequency values, explain why.
 
 The oscilloscope cursor reading showed at 26.00 us which corresponds to approximately 38.46 kHz. THis is lower than the expected SCL frequency of 400 kHz. What I think happened was that we may have placed the cursors across multiple clock periods instead of between adjacent falling edges.
+
+
+#Pictures
+![I2C Transaction](pics/ece528L_i2c_transaction.png)
+
+![OPT3001 I2C Address](pics/ece528L_opt3001_i2c_address.png)
+
+![I2C Clock Frequency](pics/ece528L_i2c_clk_freq.png)
