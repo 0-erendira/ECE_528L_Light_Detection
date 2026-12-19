@@ -85,3 +85,24 @@ The oscilloscope cursor reading showed at 26.00 us which corresponds to approxim
 ![OPT3001 I2C Address](pics/ece528L_opt3001_i2c_address.png)
 
 ![I2C Clock Frequency](pics/ece528L_i2c_clk_freq.png)
+
+# ECE 528/L Lab 5 — Light Detection
+
+## Overview
+
+This lab connects the OPT3001 ambient light sensor to the MSP432 using I²C. The program reads light intensity in lux, prints the readings to a serial terminal, and adjusts the TI-RSLK robot’s motor duty cycle based on the measured light level.
+
+## Analysis and Results
+
+- **Light readings.** Moving a flashlight closer to the sensor is expected to increase the lux reading in the serial terminal. The highest reading from the flashlight test serves as an upper reference for mapping light intensity to motor duty cycle.
+- **Motor response.** Below the selected low-light threshold, the motors are expected to stop. As the measured light level rises above the threshold, the duty cycle should increase gradually and remain at or below 70%.
+- **I²C timing.** The expected SCL clock frequency is 400 kHz, which corresponds to a period of approximately 2.5 µs on the oscilloscope.
+
+## Known Issues or Limitations
+
+- The lux reading includes light from the flashlight and the surroundings. Changes in room lighting, shadows, or sensor angle can affect when the robot starts moving and how quickly the duty cycle increases.
+- At low duty cycles, the motors may receive a PWM signal before producing enough torque to move the robot. The point at which the robot starts moving can vary with battery charge and floor surface.
+
+## Author Contributions
+
+Jose Flores and Erendira Miranda worked together on this lab.
